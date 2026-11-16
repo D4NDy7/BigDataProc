@@ -1,0 +1,43 @@
+Поездок: 3,942,643
+
+Станций: 2,402
+
+Топ-10 станций по общему числу поездок (начала / завершения):
+      6140.05  W 21 St & 6 Ave                                  14,539 /    14,567
+      6233.04  Pier 61 at Chelsea Piers                         13,480 /    13,505
+      6492.08  9 Ave & W 33 St                                  12,003 /    12,033
+      6331.01  W 31 St & 7 Ave                                  11,683 /    11,733
+      5980.10  E 17 St & Broadway                               11,505 /    11,582
+      5788.13  Lafayette St & E 8 St                            11,281 /    11,373
+      5905.14  University Pl & E 14 St                          10,957 /    11,042
+      5905.12  Broadway & E 14 St                               10,907 /    10,975
+      6912.01  7 Ave & Central Park South                       10,958 /    10,892
+      6173.08  Broadway & W 25 St                               10,763 /    10,811
+
+Сопоставлено с кварталами: 2,294 станций; вне кварталов (в т.ч. Jersey City): 108
+
+Суммы по кварталам, топ-20 (начала / завершения / всего):
+   Hudson Yards-Chelsea-Flatiron-Union Square    338,337 /    339,510 /    677,847
+   West Village                                  236,059 /    237,759 /    473,818
+   Midtown-Midtown South                         231,693 /    230,000 /    461,693
+   SoHo-TriBeCa-Civic Center-Little Italy        177,737 /    179,552 /    357,289
+   East Village                                  158,403 /    158,272 /    316,675
+   North Side-South Side                         151,415 /    152,162 /    303,577
+   Murray Hill-Kips Bay                          120,647 /    118,919 /    239,566
+   Clinton                                       106,039 /    103,560 /    209,599
+   Battery Park City-Lower Manhattan             100,634 /    101,082 /    201,716
+   Chinatown                                      97,049 /     97,653 /    194,702
+   Upper West Side                                95,679 /     94,601 /    190,280
+   DUMBO-Vinegar Hill-Downtown Brooklyn-Boerum Hill     94,493 /     94,920 /    189,413
+   Park Slope-Gowanus                             88,919 /     89,311 /    178,230
+   Turtle Bay-East Midtown                        88,303 /     86,163 /    174,466
+   Lower East Side                                86,326 /     86,090 /    172,416
+   Greenpoint                                     80,443 /     80,788 /    161,231
+   Lincoln Square                                 78,415 /     78,310 /    156,725
+   park-cemetery-etc-Manhattan                    67,856 /     67,789 /    135,645
+   Lenox Hill-Roosevelt Island                    66,938 /     67,166 /    134,104
+   Hunters Point-Sunnyside-West Maspeth           67,422 /     66,199 /    133,621
+
+Всего кварталов с поездками: 99
+Полная таблица по кварталам: E:\develop\projects\Spark HomeWorks\BigDataProc_HomeWorks\data\output\hw2\task1_zone_sums.csv
+Картограмма: E:\develop\projects\Spark HomeWorks\BigDataProc_HomeWorks\data\output\hw2\task1_choropleth.html

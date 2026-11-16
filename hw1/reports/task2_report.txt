@@ -1,0 +1,44 @@
+Отзывов: 1,689,188
+Товаров с названием: 491,194
+
+1) Товаров с отзывами: 63,001
+   Средний рейтинг по всем отзывам: 4.1375
+   Примеры (asin, средний рейтинг):
+      B00000J4GE  4.2500
+      B00001OPJV  3.2000
+      B00004RDMR  4.4706
+      B00004TEN2  4.0714
+      B00004TY7Q  4.6000
+      B00004U4MT  4.3636
+      B00004U8K4  1.8000
+      B00004Z5M1  4.6812
+      B00005219A  4.7222
+      B00005LD4T  4.5455
+
+2) Удалось сопоставить с названием: 61,820 товаров
+   Примеры:
+      2.4286  Harman Kardon FL8385 5-Disc CD Changer (Discontinued by Manufacturer)
+      3.6667  Kodak K5000-C Li-Ion Rapid Battery Charger Kit
+      4.8182  Planet Waves XLR Male to 1/4 Inch Female Balanced Adapter
+      4.6364  Grado - RS2i - Reference Series Headphones (Discontinued by Manufacturer)
+      4.6111  INTELLINET 12-Port Cat5e Wall-mount Patch Panel Compatible with 110 and Krone Pu
+      3.4286  iriver T30 1 GB MP3 Player
+      4.4211  Thermaltake iCage A2309 HDD Module with 12cm Blue LED Fan
+      4.4348  JBL Venue Series SUB12 12-Inch 500-Watt Subwoofer (Discontinued by Manufacturer)
+      4.2000  Zalman ZM-F3 120mm Quiet Case Fan with Silicone Pins
+      3.6000  Sony DCR-SR80 60GB 1MP Hard Disk Drive Handycam with 12x Optical Zoom
+
+3) Товаров с рейтингом < 3.0: 2,578
+   Топ-10 с наименьшим рейтингом:
+      1.0000  B00000JBIA  Agfa ePhoto SMILE 0.2MP Digital Camera
+      1.0000  B000F1ORW6  GE 24746 Futura HDTV Ready Antenna
+      1.0000  B000H13L4Y  ATI TV Wonder 200 PCI Video Card w/PVR Capabilities
+      1.0000  B000NNFS4C  RCA DRC8335 DVD Recorder &amp; VCR Combo With Built-In Tuner
+      1.0000  B00111JODG  StarTech HDMISPL1HH 1 feet Standard HDMI Cable - 1x HDMI (M) to 2x HDMI (F) (Dis
+      1.0000  B0013WI5SS  Dynex-DX-AP100 Adapter Mini DVI to Mini-DIN
+      1.0000  B001BLN91Y  Maxtor OneTouch 4 - 1 TB USB 2.0 Desktop External Hard Drive STM310005OTA3E1-RK
+      1.0000  B001T9N0R6  Zeikos 57-in-1 USB 2.0 Flash Memory Card Reader ZE-CR201
+      1.0000  B003KIQTXG  NEEWER&reg; Photographic Barn Door &amp; Honeycomb Grid &amp; Gel Set for Alienb
+      1.0000  B004GGRPGG  Rapid USB Charger Adapters include: Wall and Car + USB Cable for Samsung Galaxy 
+
+4) Результат сохранён: E:\develop\projects\Spark HomeWorks\BigDataProc_HomeWorks\spark\data\output\hw1\task2_low_rated

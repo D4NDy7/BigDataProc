@@ -1,0 +1,28 @@
+.idea
+.ipynb_checkpoints
+.settings
+.project
+.classpath
+.vscode
+target
+*.class
+*.iml
+*.log
+*_debug.md
+*.drawio
+
+# локальное окружение и скачанные данные
+__pycache__/
+config/
+.venv/
+tools/
+data/raw/
+data/output/
+
+# локальные артефакты Spark
+spark-warehouse/
+metastore_db/
+
+# крупные архивы, случайно попавшие в data/
+data/*.json.gz
+data/*.zip
