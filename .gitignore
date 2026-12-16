@@ -1,28 +1,68 @@
-.idea
-.ipynb_checkpoints
-.settings
-.project
-.classpath
-.vscode
-target
-*.class
+# IDE
+.idea/
+.vscode/
+.settings/
+.project/
+.classpath/
+target/
 *.iml
+*.class
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+
+# ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# логи и отладочные файлы
 *.log
 *_debug.md
 *.drawio
 
 # локальное окружение и скачанные данные
-__pycache__/
 config/
 .venv/
+venv/
 tools/
 data/raw/
 data/output/
+data/kafka/
+
+# крупные данные и архивы в data/ (не коммитим)
+data/*.parquet
+data/*.csv.gz
+data/*.json.gz
+data/*.zip
+data/*.part
+*.part
+*.tmp
 
 # локальные артефакты Spark
 spark-warehouse/
 metastore_db/
+derby.log
+checkpoints/
 
-# крупные архивы, случайно попавшие в data/
-data/*.json.gz
-data/*.zip
+# секреты и сессии
+.env
+*.env
+!*.env.example
+*.session
+*.session-journal
+
+# HW3: данные доступа Telegram и сессия telethon
+hw3/telegram.env
+hw3/telegram_session*
+hw3/telegram_code.txt

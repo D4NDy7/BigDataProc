@@ -48,24 +48,35 @@ def _setup_environment() -> None:
 
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(encoding="utf-8")
+    # воркеры PySpark тоже должны писать в UTF-8, иначе кириллица в логах ломается
+    os.environ.setdefault("PYTHONIOENCODING", "utf-8")
 
 
 _setup_environment()
 
 
-def get_spark(app_name: str, driver_memory: str = "4g"):
-    """Создаёт (или переиспользует) SparkSession в локальном режиме."""
+def get_spark(app_name: str, driver_memory: str = "4g", extra_conf: dict | None = None):
+    """Создаёт (или переиспользует) SparkSession в локальном режиме.
+
+    ``extra_conf`` — дополнительные настройки Spark (например, ``spark.jars``
+    с jar-ами Kafka-коннектора для HW3).
+    """
     from pyspark.sql import SparkSession
 
-    spark = (
+    builder = (
         SparkSession.builder.appName(app_name)
         .master("local[*]")
         .config("spark.ui.enabled", "false")
         .config("spark.ui.showConsoleProgress", "false")
         .config("spark.driver.memory", driver_memory)
         .config("spark.sql.shuffle.partitions", "8")
-        .getOrCreate()
     )
+    for key, value in (extra_conf or {}).items():
+        builder = builder.config(key, value)
+
+    spark = builder.getOrCreate()
     spark.sparkContext.setLogLevel("ERROR")
     return spark
 

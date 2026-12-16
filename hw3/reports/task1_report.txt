@@ -1,0 +1,586 @@
+HW3. Задание 1. Сообщения пользователей в каналах Telegram
+Топик: telegram-messages, брокер: 127.0.0.1:9092
+Окна: 60 с и 600 с, сдвиг 30 с (корзины по 30 с)
+Запуск: 2026-12-14 01:27:32
+[01:27:51] батч 0  окно 1 мин (сдвиг 30 с): пользователей 1  сообщений 1
+   @a_petrov, 1
+
+[01:27:51] батч 0  окно 10 мин (сдвиг 30 с): пользователей 1  сообщений 1
+   @a_petrov, 1
+
+[01:28:06] батч 1  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 60
+   @sergey_m, 11
+   @m_sidorova, 8
+   @dmitry_s, 7
+   @olga_v, 7
+   @an_popova, 6
+   @n_lebedeva, 6
+   Павел Зайцев, 5
+   @k_orlov, 4
+   @a_petrov, 3
+   @ivan_k, 3
+
+[01:28:06] батч 1  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 60
+   @sergey_m, 11
+   @m_sidorova, 8
+   @dmitry_s, 7
+   @olga_v, 7
+   @an_popova, 6
+   @n_lebedeva, 6
+   Павел Зайцев, 5
+   @k_orlov, 4
+   @a_petrov, 3
+   @ivan_k, 3
+
+[01:28:35] батч 2  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 180
+   @dmitry_s, 28
+   @m_sidorova, 23
+   @sergey_m, 20
+   @olga_v, 19
+   @an_popova, 16
+   Павел Зайцев, 16
+   @ivan_k, 15
+   @n_lebedeva, 15
+   @a_petrov, 14
+   @k_orlov, 14
+
+[01:28:35] батч 2  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 180
+   @dmitry_s, 28
+   @m_sidorova, 23
+   @sergey_m, 20
+   @olga_v, 19
+   @an_popova, 16
+   Павел Зайцев, 16
+   @ivan_k, 15
+   @n_lebedeva, 15
+   @a_petrov, 14
+   @k_orlov, 14
+
+[01:29:05] батч 3  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @dmitry_s, 37
+   @k_orlov, 27
+   @an_popova, 25
+   @n_lebedeva, 25
+   Павел Зайцев, 24
+   @ivan_k, 23
+   @m_sidorova, 23
+   @olga_v, 22
+   @sergey_m, 17
+   @a_petrov, 16
+
+[01:29:05] батч 3  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 300
+   @dmitry_s, 44
+   @an_popova, 31
+   @k_orlov, 31
+   @m_sidorova, 31
+   @n_lebedeva, 31
+   @olga_v, 29
+   Павел Зайцев, 29
+   @sergey_m, 28
+   @ivan_k, 27
+   @a_petrov, 19
+
+[01:29:35] батч 4  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @k_orlov, 31
+   @an_popova, 29
+   @dmitry_s, 26
+   @sergey_m, 25
+   @n_lebedeva, 24
+   @a_petrov, 22
+   @ivan_k, 22
+   Павел Зайцев, 22
+   @m_sidorova, 20
+   @olga_v, 19
+
+[01:29:35] батч 4  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 420
+   @dmitry_s, 54
+   @an_popova, 45
+   @k_orlov, 45
+   @sergey_m, 45
+   @m_sidorova, 43
+   @n_lebedeva, 39
+   @olga_v, 38
+   Павел Зайцев, 38
+   @ivan_k, 37
+   @a_petrov, 36
+
+[01:30:05] батч 5  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @sergey_m, 37
+   @an_popova, 31
+   @a_petrov, 25
+   @m_sidorova, 23
+   @olga_v, 23
+   @ivan_k, 22
+   @k_orlov, 21
+   @n_lebedeva, 21
+   Павел Зайцев, 20
+   @dmitry_s, 17
+
+[01:30:05] батч 5  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 540
+   @sergey_m, 65
+   @an_popova, 62
+   @dmitry_s, 61
+   @m_sidorova, 54
+   @k_orlov, 52
+   @n_lebedeva, 52
+   @olga_v, 52
+   @ivan_k, 49
+   Павел Зайцев, 49
+   @a_petrov, 44
+
+[01:30:35] батч 6  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @sergey_m, 32
+   @olga_v, 31
+   @n_lebedeva, 30
+   @an_popova, 29
+   @m_sidorova, 25
+   @ivan_k, 22
+   Павел Зайцев, 19
+   @a_petrov, 18
+   @dmitry_s, 18
+   @k_orlov, 15
+
+[01:30:35] батч 6  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 659
+   @sergey_m, 77
+   @an_popova, 74
+   @dmitry_s, 72
+   @n_lebedeva, 69
+   @olga_v, 69
+   @m_sidorova, 68
+   @k_orlov, 60
+   @ivan_k, 59
+   Павел Зайцев, 57
+   @a_petrov, 54
+
+[01:31:05] батч 7  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @olga_v, 28
+   @sergey_m, 28
+   @n_lebedeva, 27
+   @m_sidorova, 25
+   @dmitry_s, 24
+   @ivan_k, 24
+   Павел Зайцев, 22
+   @a_petrov, 21
+   @an_popova, 21
+   @k_orlov, 19
+
+[01:31:05] батч 7  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 779
+   @sergey_m, 93
+   @dmitry_s, 85
+   @an_popova, 83
+   @olga_v, 80
+   @m_sidorova, 79
+   @n_lebedeva, 79
+   @ivan_k, 73
+   @k_orlov, 71
+   Павел Зайцев, 71
+   @a_petrov, 65
+
+[01:31:35] батч 8  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @sergey_m, 32
+   @ivan_k, 27
+   @a_petrov, 26
+   @k_orlov, 26
+   Павел Зайцев, 24
+   @an_popova, 23
+   @dmitry_s, 23
+   @olga_v, 20
+   @m_sidorova, 19
+   @n_lebedeva, 19
+
+[01:31:35] батч 8  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 899
+   @sergey_m, 109
+   @an_popova, 97
+   @dmitry_s, 95
+   @olga_v, 90
+   @n_lebedeva, 88
+   @m_sidorova, 87
+   @ivan_k, 86
+   @k_orlov, 86
+   Павел Зайцев, 81
+   @a_petrov, 80
+
+[01:32:05] батч 9  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @sergey_m, 31
+   @k_orlov, 27
+   @a_petrov, 26
+   @dmitry_s, 24
+   @olga_v, 24
+   @an_popova, 23
+   Павел Зайцев, 23
+   @m_sidorova, 22
+   @ivan_k, 20
+   @n_lebedeva, 20
+
+[01:32:05] батч 9  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 019
+   @sergey_m, 124
+   @dmitry_s, 109
+   @an_popova, 106
+   @olga_v, 104
+   @m_sidorova, 101
+   @n_lebedeva, 99
+   @k_orlov, 98
+   Павел Зайцев, 94
+   @ivan_k, 93
+   @a_petrov, 91
+
+[01:32:36] батч 10  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @sergey_m, 31
+   @m_sidorova, 30
+   Павел Зайцев, 29
+   @dmitry_s, 23
+   @olga_v, 23
+   @a_petrov, 22
+   @n_lebedeva, 22
+   @an_popova, 21
+   @ivan_k, 20
+   @k_orlov, 18
+
+[01:32:36] батч 10  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 138
+   @sergey_m, 140
+   @an_popova, 118
+   @dmitry_s, 118
+   @m_sidorova, 117
+   @olga_v, 113
+   @n_lebedeva, 110
+   Павел Зайцев, 110
+   @ivan_k, 106
+   @k_orlov, 104
+   @a_petrov, 102
+
+[01:33:06] батч 11  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   Павел Зайцев, 34
+   @sergey_m, 32
+   @ivan_k, 25
+   @an_popova, 24
+   @m_sidorova, 24
+   @n_lebedeva, 23
+   @olga_v, 23
+   @a_petrov, 20
+   @dmitry_s, 17
+   @k_orlov, 17
+
+[01:33:06] батч 11  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 258
+   @sergey_m, 156
+   @an_popova, 130
+   Павел Зайцев, 128
+   @olga_v, 127
+   @dmitry_s, 126
+   @m_sidorova, 125
+   @n_lebedeva, 122
+   @ivan_k, 118
+   @k_orlov, 115
+   @a_petrov, 111
+
+[01:33:35] батч 12  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @olga_v, 32
+   @ivan_k, 29
+   Павел Зайцев, 27
+   @an_popova, 26
+   @sergey_m, 26
+   @n_lebedeva, 23
+   @k_orlov, 22
+   @m_sidorova, 22
+   @dmitry_s, 18
+   @a_petrov, 14
+
+[01:33:35] батч 12  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 378
+   @sergey_m, 166
+   @an_popova, 145
+   @olga_v, 145
+   @m_sidorova, 139
+   Павел Зайцев, 137
+   @dmitry_s, 136
+   @ivan_k, 135
+   @n_lebedeva, 133
+   @k_orlov, 126
+   @a_petrov, 116
+
+[01:34:05] батч 13  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @olga_v, 34
+   @ivan_k, 31
+   @m_sidorova, 31
+   @k_orlov, 26
+   @n_lebedeva, 26
+   @an_popova, 25
+   @sergey_m, 25
+   @dmitry_s, 16
+   Павел Зайцев, 15
+   @a_petrov, 11
+
+[01:34:05] батч 13  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 498
+   @sergey_m, 181
+   @olga_v, 161
+   @m_sidorova, 156
+   @an_popova, 155
+   @ivan_k, 149
+   @n_lebedeva, 148
+   Павел Зайцев, 143
+   @dmitry_s, 142
+   @k_orlov, 141
+   @a_petrov, 122
+
+[01:34:36] батч 14  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @ivan_k, 30
+   @sergey_m, 30
+   @m_sidorova, 29
+   @k_orlov, 27
+   @olga_v, 26
+   @n_lebedeva, 23
+   @a_petrov, 22
+   @an_popova, 20
+   Павел Зайцев, 18
+   @dmitry_s, 15
+
+[01:34:36] батч 14  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 618
+   @sergey_m, 196
+   @olga_v, 171
+   @m_sidorova, 168
+   @an_popova, 165
+   @ivan_k, 165
+   @n_lebedeva, 156
+   Павел Зайцев, 155
+   @k_orlov, 153
+   @dmitry_s, 151
+   @a_petrov, 138
+
+[01:35:06] батч 15  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @a_petrov, 32
+   @ivan_k, 28
+   @sergey_m, 27
+   @m_sidorova, 26
+   @k_orlov, 24
+   Павел Зайцев, 24
+   @an_popova, 23
+   @n_lebedeva, 20
+   @dmitry_s, 18
+   @olga_v, 17
+
+[01:35:06] батч 15  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 737
+   @sergey_m, 208
+   @m_sidorova, 182
+   @an_popova, 178
+   @olga_v, 178
+   @ivan_k, 177
+   @n_lebedeva, 168
+   Павел Зайцев, 167
+   @k_orlov, 165
+   @dmitry_s, 160
+   @a_petrov, 154
+
+[01:35:36] батч 16  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @a_petrov, 30
+   @ivan_k, 30
+   @m_sidorova, 30
+   @n_lebedeva, 26
+   Павел Зайцев, 24
+   @an_popova, 22
+   @k_orlov, 21
+   @sergey_m, 21
+   @olga_v, 18
+   @dmitry_s, 17
+
+[01:35:36] батч 16  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 857
+   @sergey_m, 217
+   @m_sidorova, 198
+   @ivan_k, 195
+   @olga_v, 189
+   @an_popova, 187
+   @n_lebedeva, 182
+   Павел Зайцев, 179
+   @k_orlov, 174
+   @a_petrov, 168
+   @dmitry_s, 168
+
+[01:36:06] батч 17  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @a_petrov, 28
+   @ivan_k, 28
+   @k_orlov, 28
+   @n_lebedeva, 26
+   @m_sidorova, 25
+   @sergey_m, 24
+   Павел Зайцев, 22
+   @an_popova, 21
+   @olga_v, 21
+   @dmitry_s, 17
+
+[01:36:06] батч 17  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 1 977
+   @sergey_m, 232
+   @m_sidorova, 207
+   @ivan_k, 205
+   @an_popova, 199
+   @olga_v, 199
+   @n_lebedeva, 194
+   @k_orlov, 193
+   Павел Зайцев, 189
+   @a_petrov, 182
+   @dmitry_s, 177
+
+[01:36:36] батч 18  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @k_orlov, 32
+   @sergey_m, 26
+   Павел Зайцев, 26
+   @a_petrov, 25
+   @n_lebedeva, 24
+   @an_popova, 23
+   @dmitry_s, 23
+   @olga_v, 22
+   @m_sidorova, 21
+   @ivan_k, 18
+
+[01:36:36] батч 18  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 097
+   @sergey_m, 243
+   @m_sidorova, 219
+   @ivan_k, 213
+   @olga_v, 211
+   @an_popova, 210
+   @k_orlov, 206
+   @n_lebedeva, 206
+   Павел Зайцев, 205
+   @a_petrov, 193
+   @dmitry_s, 191
+
+[01:37:06] батч 19  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @m_sidorova, 28
+   Павел Зайцев, 28
+   @an_popova, 26
+   @n_lebedeva, 26
+   @dmitry_s, 24
+   @k_orlov, 24
+   @olga_v, 22
+   @sergey_m, 22
+   @a_petrov, 20
+   @ivan_k, 19
+
+[01:37:06] батч 19  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 216
+   @sergey_m, 254
+   @m_sidorova, 235
+   @an_popova, 225
+   @ivan_k, 224
+   @olga_v, 221
+   @n_lebedeva, 220
+   @k_orlov, 217
+   Павел Зайцев, 217
+   @a_petrov, 202
+   @dmitry_s, 201
+
+[01:37:36] батч 20  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @olga_v, 30
+   @n_lebedeva, 27
+   Павел Зайцев, 27
+   @a_petrov, 25
+   @sergey_m, 25
+   @an_popova, 24
+   @m_sidorova, 22
+   @ivan_k, 20
+   @k_orlov, 20
+   @dmitry_s, 19
+
+[01:37:36] батч 20  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 336
+   @sergey_m, 268
+   @m_sidorova, 241
+   @olga_v, 241
+   @an_popova, 234
+   @ivan_k, 233
+   @n_lebedeva, 233
+   Павел Зайцев, 232
+   @k_orlov, 226
+   @a_petrov, 218
+   @dmitry_s, 210
+
+[01:38:06] батч 21  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @olga_v, 29
+   @dmitry_s, 28
+   @a_petrov, 26
+   @sergey_m, 26
+   Павел Зайцев, 25
+   @ivan_k, 24
+   @an_popova, 23
+   @n_lebedeva, 21
+   @k_orlov, 19
+   @m_sidorova, 19
+
+[01:38:06] батч 21  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 395
+   @sergey_m, 269
+   @m_sidorova, 246
+   @ivan_k, 244
+   @olga_v, 243
+   @an_popova, 242
+   Павел Зайцев, 237
+   @n_lebedeva, 235
+   @k_orlov, 232
+   @a_petrov, 225
+   @dmitry_s, 222
+
+[01:38:36] батч 22  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 240
+   @dmitry_s, 31
+   @m_sidorova, 28
+   @n_lebedeva, 28
+   @k_orlov, 23
+   @olga_v, 23
+   @a_petrov, 22
+   @ivan_k, 22
+   @an_popova, 21
+   @sergey_m, 21
+   Павел Зайцев, 21
+
+[01:38:36] батч 22  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 396
+   @sergey_m, 269
+   @m_sidorova, 246
+   @n_lebedeva, 246
+   @olga_v, 245
+   @ivan_k, 240
+   @an_popova, 239
+   Павел Зайцев, 237
+   @k_orlov, 235
+   @a_petrov, 226
+   @dmitry_s, 213
+
+[01:39:06] батч 23  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @n_lebedeva, 31
+   @a_petrov, 27
+   @k_orlov, 25
+   Павел Зайцев, 25
+   @dmitry_s, 24
+   @m_sidorova, 24
+   @an_popova, 23
+   @sergey_m, 22
+   @olga_v, 21
+   @ivan_k, 17
+
+[01:39:06] батч 23  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 395
+   @sergey_m, 274
+   @m_sidorova, 247
+   @olga_v, 242
+   @n_lebedeva, 241
+   @an_popova, 240
+   @ivan_k, 238
+   Павел Зайцев, 238
+   @a_petrov, 236
+   @k_orlov, 230
+   @dmitry_s, 209
+
+[01:39:36] батч 24  окно 1 мин (сдвиг 30 с): пользователей 10  сообщений 239
+   @an_popova, 30
+   @a_petrov, 28
+   @dmitry_s, 28
+   @m_sidorova, 26
+   @n_lebedeva, 25
+   Павел Зайцев, 25
+   @sergey_m, 21
+   @ivan_k, 20
+   @k_orlov, 20
+   @olga_v, 16
+
+[01:39:36] батч 24  окно 10 мин (сдвиг 30 с): пользователей 10  сообщений 2 395
+   @sergey_m, 265
+   @m_sidorova, 252
+   @n_lebedeva, 247
+   @olga_v, 242
+   @an_popova, 240
+   Павел Зайцев, 240
+   @ivan_k, 238
+   @a_petrov, 232
+   @k_orlov, 224
+   @dmitry_s, 215
+

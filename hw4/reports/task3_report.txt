@@ -1,0 +1,426 @@
+HW4. Задание 3. Факторизация матрицы (ALS)
+Фамилия: Недорезов → вариант 35
+
+=== Набор: small — рейтингов 100 836 (train_init 80 578, test 20 258) ===
+1) Кросс-валидация ALS, k=4, rank=[5, 10, 15], regParam=[0.001, 0.01, 0.1, 1, 10], maxIter=10:
+  Размеры фолдов: fold 0: 20 108, fold 1: 20 176, fold 2: 20 232, fold 3: 20 062
+    rank=5  regParam=0.001 fold=0: RMSE 1.2885 (без прогноза 1 019 пар, 9.8 с) [1/60]
+    rank=5  regParam=0.001 fold=1: RMSE 1.3263 (без прогноза 994 пар, 3.3 с) [2/60]
+    rank=5  regParam=0.001 fold=2: RMSE 1.2379 (без прогноза 987 пар, 3.2 с) [3/60]
+    rank=5  regParam=0.001 fold=3: RMSE 1.2779 (без прогноза 989 пар, 2.8 с) [4/60]
+  → rank=5, regParam=0.001: средний RMSE по фолдам 1.2827
+    rank=5  regParam=0.01  fold=0: RMSE 1.1074 (без прогноза 1 019 пар, 2.8 с) [5/60]
+    rank=5  regParam=0.01  fold=1: RMSE 1.1058 (без прогноза 994 пар, 2.8 с) [6/60]
+    rank=5  regParam=0.01  fold=2: RMSE 1.0975 (без прогноза 987 пар, 2.9 с) [7/60]
+    rank=5  regParam=0.01  fold=3: RMSE 1.0854 (без прогноза 989 пар, 3.1 с) [8/60]
+  → rank=5, regParam=0.01: средний RMSE по фолдам 1.0990
+    rank=5  regParam=0.1   fold=0: RMSE 0.9148 (без прогноза 1 019 пар, 2.5 с) [9/60]
+    rank=5  regParam=0.1   fold=1: RMSE 0.9149 (без прогноза 994 пар, 2.5 с) [10/60]
+    rank=5  regParam=0.1   fold=2: RMSE 0.9104 (без прогноза 987 пар, 2.7 с) [11/60]
+    rank=5  regParam=0.1   fold=3: RMSE 0.9106 (без прогноза 989 пар, 2.4 с) [12/60]
+  → rank=5, regParam=0.1: средний RMSE по фолдам 0.9127
+    rank=5  regParam=1     fold=0: RMSE 1.3243 (без прогноза 1 019 пар, 2.6 с) [13/60]
+    rank=5  regParam=1     fold=1: RMSE 1.3247 (без прогноза 994 пар, 2.4 с) [14/60]
+    rank=5  regParam=1     fold=2: RMSE 1.3233 (без прогноза 987 пар, 2.8 с) [15/60]
+    rank=5  regParam=1     fold=3: RMSE 1.3250 (без прогноза 989 пар, 2.4 с) [16/60]
+  → rank=5, regParam=1: средний RMSE по фолдам 1.3243
+    rank=5  regParam=10    fold=0: RMSE 3.6636 (без прогноза 1 019 пар, 2.4 с) [17/60]
+    rank=5  regParam=10    fold=1: RMSE 3.6642 (без прогноза 994 пар, 2.6 с) [18/60]
+    rank=5  regParam=10    fold=2: RMSE 3.6739 (без прогноза 987 пар, 2.6 с) [19/60]
+    rank=5  regParam=10    fold=3: RMSE 3.6691 (без прогноза 989 пар, 2.5 с) [20/60]
+  → rank=5, regParam=10: средний RMSE по фолдам 3.6677
+    rank=10 regParam=0.001 fold=0: RMSE 1.4637 (без прогноза 1 019 пар, 2.4 с) [21/60]
+    rank=10 regParam=0.001 fold=1: RMSE 1.4802 (без прогноза 994 пар, 2.4 с) [22/60]
+    rank=10 regParam=0.001 fold=2: RMSE 1.4538 (без прогноза 987 пар, 2.3 с) [23/60]
+    rank=10 regParam=0.001 fold=3: RMSE 1.4528 (без прогноза 989 пар, 2.8 с) [24/60]
+  → rank=10, regParam=0.001: средний RMSE по фолдам 1.4626
+    rank=10 regParam=0.01  fold=0: RMSE 1.2272 (без прогноза 1 019 пар, 2.2 с) [25/60]
+    rank=10 regParam=0.01  fold=1: RMSE 1.2154 (без прогноза 994 пар, 2.4 с) [26/60]
+    rank=10 regParam=0.01  fold=2: RMSE 1.2257 (без прогноза 987 пар, 2.5 с) [27/60]
+    rank=10 regParam=0.01  fold=3: RMSE 1.2233 (без прогноза 989 пар, 3.0 с) [28/60]
+  → rank=10, regParam=0.01: средний RMSE по фолдам 1.2229
+    rank=10 regParam=0.1   fold=0: RMSE 0.9189 (без прогноза 1 019 пар, 2.4 с) [29/60]
+    rank=10 regParam=0.1   fold=1: RMSE 0.9155 (без прогноза 994 пар, 2.6 с) [30/60]
+    rank=10 regParam=0.1   fold=2: RMSE 0.9123 (без прогноза 987 пар, 2.4 с) [31/60]
+    rank=10 regParam=0.1   fold=3: RMSE 0.9146 (без прогноза 989 пар, 2.7 с) [32/60]
+  → rank=10, regParam=0.1: средний RMSE по фолдам 0.9153
+    rank=10 regParam=1     fold=0: RMSE 1.3243 (без прогноза 1 019 пар, 2.5 с) [33/60]
+    rank=10 regParam=1     fold=1: RMSE 1.3247 (без прогноза 994 пар, 2.6 с) [34/60]
+    rank=10 regParam=1     fold=2: RMSE 1.3233 (без прогноза 987 пар, 2.4 с) [35/60]
+    rank=10 regParam=1     fold=3: RMSE 1.3250 (без прогноза 989 пар, 2.4 с) [36/60]
+  → rank=10, regParam=1: средний RMSE по фолдам 1.3243
+    rank=10 regParam=10    fold=0: RMSE 3.6636 (без прогноза 1 019 пар, 2.4 с) [37/60]
+    rank=10 regParam=10    fold=1: RMSE 3.6642 (без прогноза 994 пар, 2.6 с) [38/60]
+    rank=10 regParam=10    fold=2: RMSE 3.6739 (без прогноза 987 пар, 2.3 с) [39/60]
+    rank=10 regParam=10    fold=3: RMSE 3.6691 (без прогноза 989 пар, 2.7 с) [40/60]
+  → rank=10, regParam=10: средний RMSE по фолдам 3.6677
+    rank=15 regParam=0.001 fold=0: RMSE 1.5626 (без прогноза 1 019 пар, 2.3 с) [41/60]
+    rank=15 regParam=0.001 fold=1: RMSE 1.5790 (без прогноза 994 пар, 2.4 с) [42/60]
+    rank=15 regParam=0.001 fold=2: RMSE 1.5468 (без прогноза 987 пар, 2.3 с) [43/60]
+    rank=15 regParam=0.001 fold=3: RMSE 1.5698 (без прогноза 989 пар, 2.4 с) [44/60]
+  → rank=15, regParam=0.001: средний RMSE по фолдам 1.5645
+    rank=15 regParam=0.01  fold=0: RMSE 1.2773 (без прогноза 1 019 пар, 2.3 с) [45/60]
+    rank=15 regParam=0.01  fold=1: RMSE 1.3021 (без прогноза 994 пар, 2.2 с) [46/60]
+    rank=15 regParam=0.01  fold=2: RMSE 1.3008 (без прогноза 987 пар, 2.5 с) [47/60]
+    rank=15 regParam=0.01  fold=3: RMSE 1.2642 (без прогноза 989 пар, 2.3 с) [48/60]
+  → rank=15, regParam=0.01: средний RMSE по фолдам 1.2861
+    rank=15 regParam=0.1   fold=0: RMSE 0.9150 (без прогноза 1 019 пар, 2.4 с) [49/60]
+    rank=15 regParam=0.1   fold=1: RMSE 0.9191 (без прогноза 994 пар, 2.5 с) [50/60]
+    rank=15 regParam=0.1   fold=2: RMSE 0.9121 (без прогноза 987 пар, 2.6 с) [51/60]
+    rank=15 regParam=0.1   fold=3: RMSE 0.9119 (без прогноза 989 пар, 2.2 с) [52/60]
+  → rank=15, regParam=0.1: средний RMSE по фолдам 0.9145
+    rank=15 regParam=1     fold=0: RMSE 1.3243 (без прогноза 1 019 пар, 2.5 с) [53/60]
+    rank=15 regParam=1     fold=1: RMSE 1.3247 (без прогноза 994 пар, 2.4 с) [54/60]
+    rank=15 regParam=1     fold=2: RMSE 1.3233 (без прогноза 987 пар, 2.5 с) [55/60]
+    rank=15 regParam=1     fold=3: RMSE 1.3250 (без прогноза 989 пар, 2.3 с) [56/60]
+  → rank=15, regParam=1: средний RMSE по фолдам 1.3243
+    rank=15 regParam=10    fold=0: RMSE 3.6636 (без прогноза 1 019 пар, 2.3 с) [57/60]
+    rank=15 regParam=10    fold=1: RMSE 3.6642 (без прогноза 994 пар, 3.1 с) [58/60]
+    rank=15 regParam=10    fold=2: RMSE 3.6739 (без прогноза 987 пар, 2.2 с) [59/60]
+    rank=15 regParam=10    fold=3: RMSE 3.6691 (без прогноза 989 пар, 2.4 с) [60/60]
+  → rank=15, regParam=10: средний RMSE по фолдам 3.6677
+  Лучшая модель: rank=5, regParam=0.1, CV RMSE 0.9127 (перебор 60 моделей за 159.7 с)
+2) Лучшая модель (rank=5, regParam=0.1) на train_init → RMSE на test: 0.8756 (пар без прогноза из-за холодного старта: 821 из 20 258, 2.6 с)
+3) Сравнение с коллаборативной фильтрацией (item-based):
+  RMSE item-based CF на test: 0.9328 (пар 20 258, схожесть на подвыборке 1, тест на подвыборке 1, 15.7 с)
+  ALS RMSE 0.8756 против CF RMSE 0.9328: ALS лучше на 0.0572
+  Пользователи для сравнения (с наибольшим числом оценок): 414, 599, 474, 448, 274
+
+  Пользователь 414 (оценок в train_init: 2140):
+    ALS:
+        96004  5.313  Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsub
+         3379  5.313  On the Beach (1959)
+       141718  4.946  Deathgasm (2015)
+       171495  4.942  Cosmos
+        84847  4.900  Emma (2009)
+         8235  4.897  Safety Last! (1923)
+         6201  4.897  Lady Jane (1986)
+         5416  4.893  Cherish (2002)
+         5328  4.893  Rain (2001)
+         7748  4.879  Pierrot le fou (1965)
+    CF (item-based):
+          541  5.000  Blade Runner (1982)
+          926  5.000  All About Eve (1950)
+         1300  5.000  My Life as a Dog (Mitt liv som hund) (1985)
+         3429  5.000  Creature Comforts (1989)
+         7099  5.000  Nausicaä of the Valley of the Wind (Kaze no tani no Naushika
+       149406  5.000  Kung Fu Panda 3 (2016)
+          105  5.000  Bridges of Madison County, The (1995)
+          345  5.000  Adventures of Priscilla, Queen of the Desert, The (1994)
+          627  5.000  Last Supper, The (1995)
+          745  5.000  Wallace & Gromit: A Close Shave (1995)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 599 (оценок в train_init: 1983):
+    ALS:
+        96004  4.339  Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsub
+         3379  4.339  On the Beach (1959)
+       141718  4.153  Deathgasm (2015)
+         7748  4.022  Pierrot le fou (1965)
+          187  3.995  Party Girl (1995)
+       102217  3.950  Bill Hicks: Revelations (1993)
+         3030  3.910  Yojimbo (1961)
+       177593  3.888  Three Billboards Outside Ebbing, Missouri (2017)
+        27156  3.886  Neon Genesis Evangelion: The End of Evangelion (Shin seiki E
+       170355  3.871  Mulholland Dr. (1999)
+    CF (item-based):
+          425  5.000  Blue Sky (1994)
+          759  5.000  Maya Lin: A Strong Clear Vision (1994)
+         1946  5.000  Marty (1955)
+         2324  5.000  Life Is Beautiful (La Vita è bella) (1997)
+         7107  5.000  Foul Play (1978)
+         7216  4.554  High Sierra (1941)
+         2494  4.503  Last Days, The (1998)
+         3849  4.503  The Spiral Staircase (1945)
+         3330  4.500  Splendor in the Grass (1961)
+         5669  4.500  Bowling for Columbine (2002)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 474 (оценок в train_init: 1632):
+    ALS:
+         8235  4.879  Safety Last! (1923)
+         6201  4.879  Lady Jane (1986)
+        96004  4.704  Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsub
+         3379  4.704  On the Beach (1959)
+        89904  4.687  The Artist (2011)
+         7767  4.675  Best of Youth, The (La meglio gioventù) (2003)
+         3096  4.646  My Man Godfrey (1957)
+         3224  4.622  Woman in the Dunes (Suna no onna) (1964)
+       177593  4.618  Three Billboards Outside Ebbing, Missouri (2017)
+         6732  4.613  Hello, Dolly! (1969)
+    CF (item-based):
+          290  5.000  Once Were Warriors (1994)
+          388  5.000  Boys Life (1995)
+          472  5.000  I'll Do Anything (1994)
+          509  5.000  Piano, The (1993)
+          627  5.000  Last Supper, The (1995)
+         1680  5.000  Sliding Doors (1998)
+         2324  5.000  Life Is Beautiful (La Vita è bella) (1997)
+        69436  5.000  Year One (2009)
+       112911  5.000  Hercules (2014)
+           48  4.759  Pocahontas (1995)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 448 (оценок в train_init: 1494):
+    ALS:
+       132333  4.870  Seve (2014)
+        96004  4.846  Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsub
+         3379  4.846  On the Beach (1959)
+         3266  4.839  Man Bites Dog (C'est arrivé près de chez vous) (1992)
+       177593  4.708  Three Billboards Outside Ebbing, Missouri (2017)
+         5915  4.615  Victory (a.k.a. Escape to Victory) (1981)
+          187  4.579  Party Girl (1995)
+         8235  4.569  Safety Last! (1923)
+         6201  4.569  Lady Jane (1986)
+         7748  4.529  Pierrot le fou (1965)
+    CF (item-based):
+         1358  5.000  Sling Blade (1996)
+         3334  5.000  Key Largo (1948)
+          431  5.000  Carlito's Way (1993)
+          902  5.000  Breakfast at Tiffany's (1961)
+          910  5.000  Some Like It Hot (1959)
+         1207  5.000  To Kill a Mockingbird (1962)
+         1231  5.000  Right Stuff, The (1983)
+         1253  5.000  Day the Earth Stood Still, The (1951)
+         1303  5.000  Man Who Would Be King, The (1975)
+         1342  5.000  Candyman (1992)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 274 (оценок в train_init: 1082):
+    ALS:
+        96004  4.940  Dragon Ball Z: The History of Trunks (Doragon bôru Z: Zetsub
+         3379  4.940  On the Beach (1959)
+        33649  4.792  Saving Face (2004)
+       141718  4.735  Deathgasm (2015)
+        32892  4.632  Ivan's Childhood (a.k.a. My Name is Ivan) (Ivanovo detstvo) 
+       102217  4.608  Bill Hicks: Revelations (1993)
+       171495  4.607  Cosmos
+         5075  4.504  Waydowntown (2000)
+          951  4.494  His Girl Friday (1940)
+         7748  4.494  Pierrot le fou (1965)
+    CF (item-based):
+       109487  5.000  Interstellar (2014)
+       134130  4.506  The Martian (2015)
+          350  4.500  Client, The (1994)
+          383  4.500  Wyatt Earp (1994)
+         1718  4.500  Stranger in the House (1997)
+         1875  4.500  Clockwatchers (1997)
+         2391  4.500  Simple Plan, A (1998)
+         2937  4.500  Palm Beach Story, The (1942)
+         3016  4.500  Creepshow (1982)
+         3359  4.500  Breaking Away (1979)
+    Пересечение топ-10: 0 из 10
+
+  Итого: среднее пересечение топ-10 списков ALS и CF — 0.0 из 10
+
+=== Набор: full — рейтингов 33 832 162 (train_init 27 064 799, test 6 767 363) ===
+1) Кросс-валидация ALS, k=4, rank=[5, 10, 15], regParam=[0.001, 0.01, 0.1, 1, 10], maxIter=10, CV на подвыборке train_init 0.5 (13 533 694 рейтингов):
+  Размеры фолдов: fold 0: 3 384 304, fold 1: 3 379 270, fold 2: 3 383 172, fold 3: 3 386 948
+    rank=5  regParam=0.001 fold=0: RMSE 0.9640 (без прогноза 12 695 пар, 12.6 с) [1/60]
+    rank=5  regParam=0.001 fold=1: RMSE 0.9549 (без прогноза 12 779 пар, 15.0 с) [2/60]
+    rank=5  regParam=0.001 fold=2: RMSE 0.9527 (без прогноза 12 743 пар, 10.9 с) [3/60]
+    rank=5  regParam=0.001 fold=3: RMSE 0.9466 (без прогноза 12 808 пар, 14.2 с) [4/60]
+  → rank=5, regParam=0.001: средний RMSE по фолдам 0.9545
+    rank=5  regParam=0.01  fold=0: RMSE 0.8941 (без прогноза 12 695 пар, 13.7 с) [5/60]
+    rank=5  regParam=0.01  fold=1: RMSE 0.8911 (без прогноза 12 779 пар, 18.0 с) [6/60]
+    rank=5  regParam=0.01  fold=2: RMSE 0.8895 (без прогноза 12 743 пар, 28.2 с) [7/60]
+    rank=5  regParam=0.01  fold=3: RMSE 0.8837 (без прогноза 12 808 пар, 11.3 с) [8/60]
+  → rank=5, regParam=0.01: средний RMSE по фолдам 0.8896
+    rank=5  regParam=0.1   fold=0: RMSE 0.8442 (без прогноза 12 695 пар, 45.2 с) [9/60]
+    rank=5  regParam=0.1   fold=1: RMSE 0.8410 (без прогноза 12 779 пар, 26.1 с) [10/60]
+    rank=5  regParam=0.1   fold=2: RMSE 0.8409 (без прогноза 12 743 пар, 22.5 с) [11/60]
+    rank=5  regParam=0.1   fold=3: RMSE 0.8402 (без прогноза 12 808 пар, 20.7 с) [12/60]
+  → rank=5, regParam=0.1: средний RMSE по фолдам 0.8416
+    rank=5  regParam=1     fold=0: RMSE 1.3272 (без прогноза 12 695 пар, 14.4 с) [13/60]
+    rank=5  regParam=1     fold=1: RMSE 1.3273 (без прогноза 12 779 пар, 21.0 с) [14/60]
+    rank=5  regParam=1     fold=2: RMSE 1.3267 (без прогноза 12 743 пар, 20.1 с) [15/60]
+    rank=5  regParam=1     fold=3: RMSE 1.3260 (без прогноза 12 808 пар, 14.1 с) [16/60]
+  → rank=5, regParam=1: средний RMSE по фолдам 1.3268
+    rank=5  regParam=10    fold=0: RMSE 3.6996 (без прогноза 12 695 пар, 14.3 с) [17/60]
+    rank=5  regParam=10    fold=1: RMSE 3.6997 (без прогноза 12 779 пар, 12.9 с) [18/60]
+    rank=5  regParam=10    fold=2: RMSE 3.6994 (без прогноза 12 743 пар, 11.3 с) [19/60]
+    rank=5  regParam=10    fold=3: RMSE 3.6987 (без прогноза 12 808 пар, 12.2 с) [20/60]
+  → rank=5, regParam=10: средний RMSE по фолдам 3.6993
+    rank=10 regParam=0.001 fold=0: RMSE 0.9848 (без прогноза 12 695 пар, 17.8 с) [21/60]
+    rank=10 regParam=0.001 fold=1: RMSE 0.9815 (без прогноза 12 779 пар, 20.9 с) [22/60]
+    rank=10 regParam=0.001 fold=2: RMSE 0.9787 (без прогноза 12 743 пар, 31.9 с) [23/60]
+    rank=10 regParam=0.001 fold=3: RMSE 0.9857 (без прогноза 12 808 пар, 40.0 с) [24/60]
+  → rank=10, regParam=0.001: средний RMSE по фолдам 0.9827
+    rank=10 regParam=0.01  fold=0: RMSE 0.9185 (без прогноза 12 695 пар, 27.5 с) [25/60]
+    rank=10 regParam=0.01  fold=1: RMSE 0.9231 (без прогноза 12 779 пар, 26.6 с) [26/60]
+    rank=10 regParam=0.01  fold=2: RMSE 0.9213 (без прогноза 12 743 пар, 20.7 с) [27/60]
+    rank=10 regParam=0.01  fold=3: RMSE 0.9200 (без прогноза 12 808 пар, 18.4 с) [28/60]
+  → rank=10, regParam=0.01: средний RMSE по фолдам 0.9207
+    rank=10 regParam=0.1   fold=0: RMSE 0.8303 (без прогноза 12 695 пар, 18.1 с) [29/60]
+    rank=10 regParam=0.1   fold=1: RMSE 0.8331 (без прогноза 12 779 пар, 17.3 с) [30/60]
+    rank=10 regParam=0.1   fold=2: RMSE 0.8349 (без прогноза 12 743 пар, 22.0 с) [31/60]
+    rank=10 regParam=0.1   fold=3: RMSE 0.8306 (без прогноза 12 808 пар, 20.3 с) [32/60]
+  → rank=10, regParam=0.1: средний RMSE по фолдам 0.8322
+    rank=10 regParam=1     fold=0: RMSE 1.3272 (без прогноза 12 695 пар, 35.1 с) [33/60]
+    rank=10 regParam=1     fold=1: RMSE 1.3273 (без прогноза 12 779 пар, 31.1 с) [34/60]
+    rank=10 regParam=1     fold=2: RMSE 1.3267 (без прогноза 12 743 пар, 29.5 с) [35/60]
+    rank=10 regParam=1     fold=3: RMSE 1.3260 (без прогноза 12 808 пар, 36.8 с) [36/60]
+  → rank=10, regParam=1: средний RMSE по фолдам 1.3268
+    rank=10 regParam=10    fold=0: RMSE 3.6996 (без прогноза 12 695 пар, 21.1 с) [37/60]
+    rank=10 regParam=10    fold=1: RMSE 3.6997 (без прогноза 12 779 пар, 15.1 с) [38/60]
+    rank=10 regParam=10    fold=2: RMSE 3.6994 (без прогноза 12 743 пар, 17.9 с) [39/60]
+    rank=10 regParam=10    fold=3: RMSE 3.6987 (без прогноза 12 808 пар, 19.1 с) [40/60]
+  → rank=10, regParam=10: средний RMSE по фолдам 3.6993
+    rank=15 regParam=0.001 fold=0: RMSE 1.0228 (без прогноза 12 695 пар, 22.9 с) [41/60]
+    rank=15 regParam=0.001 fold=1: RMSE 1.0251 (без прогноза 12 779 пар, 22.2 с) [42/60]
+    rank=15 regParam=0.001 fold=2: RMSE 1.0238 (без прогноза 12 743 пар, 28.8 с) [43/60]
+    rank=15 regParam=0.001 fold=3: RMSE 1.0233 (без прогноза 12 808 пар, 21.8 с) [44/60]
+  → rank=15, regParam=0.001: средний RMSE по фолдам 1.0237
+    rank=15 regParam=0.01  fold=0: RMSE 0.9502 (без прогноза 12 695 пар, 65.0 с) [45/60]
+    rank=15 regParam=0.01  fold=1: RMSE 0.9523 (без прогноза 12 779 пар, 42.6 с) [46/60]
+    rank=15 regParam=0.01  fold=2: RMSE 0.9506 (без прогноза 12 743 пар, 37.2 с) [47/60]
+    rank=15 regParam=0.01  fold=3: RMSE 0.9486 (без прогноза 12 808 пар, 26.8 с) [48/60]
+  → rank=15, regParam=0.01: средний RMSE по фолдам 0.9504
+    rank=15 regParam=0.1   fold=0: RMSE 0.8304 (без прогноза 12 695 пар, 20.9 с) [49/60]
+    rank=15 regParam=0.1   fold=1: RMSE 0.8317 (без прогноза 12 779 пар, 21.9 с) [50/60]
+    rank=15 regParam=0.1   fold=2: RMSE 0.8294 (без прогноза 12 743 пар, 27.1 с) [51/60]
+    rank=15 regParam=0.1   fold=3: RMSE 0.8324 (без прогноза 12 808 пар, 23.2 с) [52/60]
+  → rank=15, regParam=0.1: средний RMSE по фолдам 0.8310
+    rank=15 regParam=1     fold=0: RMSE 1.3272 (без прогноза 12 695 пар, 26.7 с) [53/60]
+    rank=15 regParam=1     fold=1: RMSE 1.3273 (без прогноза 12 779 пар, 27.7 с) [54/60]
+    rank=15 regParam=1     fold=2: RMSE 1.3267 (без прогноза 12 743 пар, 39.6 с) [55/60]
+    rank=15 regParam=1     fold=3: RMSE 1.3260 (без прогноза 12 808 пар, 48.9 с) [56/60]
+  → rank=15, regParam=1: средний RMSE по фолдам 1.3268
+    rank=15 regParam=10    fold=0: RMSE 3.6996 (без прогноза 12 695 пар, 46.7 с) [57/60]
+    rank=15 regParam=10    fold=1: RMSE 3.6997 (без прогноза 12 779 пар, 39.9 с) [58/60]
+    rank=15 regParam=10    fold=2: RMSE 3.6994 (без прогноза 12 743 пар, 16.5 с) [59/60]
+    rank=15 regParam=10    fold=3: RMSE 3.6987 (без прогноза 12 808 пар, 21.5 с) [60/60]
+  → rank=15, regParam=10: средний RMSE по фолдам 3.6993
+  Лучшая модель: rank=15, regParam=0.1, CV RMSE 0.8310 (перебор 60 моделей за 1473.4 с)
+2) Лучшая модель (rank=15, regParam=0.1) на train_init → RMSE на test: 0.8060 (пар без прогноза из-за холодного старта: 6 888 из 6 767 363, 38.9 с)
+3) Сравнение с коллаборативной фильтрацией (item-based):
+  RMSE item-based CF на test: 0.9352 (пар 1 354 386, схожесть на подвыборке 0.1, тест на подвыборке 0.2, 57.4 с)
+  ALS RMSE 0.8060 против CF RMSE 0.9352: ALS лучше на 0.1292
+  Пользователи для сравнения (с наибольшим числом оценок): 189614, 48766, 207216, 175998, 76618
+
+  Пользователь 189614 (оценок в train_init: 26784):
+    ALS:
+       286911  5.084  Titler (2000)
+       204304  4.978  Leningrad: Kolshik (2017)
+       227066  4.909  Friendly Fire (2006)
+       275201  4.861  Gensan Punch (2021)
+       215705  4.849  Last Man Club (2016)
+       205455  4.849  When the Mountains Tremble (1983)
+       203986  4.849  Cobra Gypsies (2015)
+       202944  4.849  Lumière (1976)
+       202595  4.849  Ode to the Goose (2018)
+       198527  4.849  Drift (2017)
+    CF (item-based):
+       165291  5.000  The Christmas Shoes (2002)
+          201  5.000  Three Wishes (1995)
+          580  5.000  Princess Caraboo (1994)
+          867  5.000  Carpool (1996)
+         1202  5.000  Withnail & I (1987)
+         1679  5.000  Chairman of the Board (1998)
+         2546  5.000  Deep End of the Ocean, The (1999)
+         2665  5.000  Earth vs. the Flying Saucers (1956)
+         2848  5.000  Othello (Tragedy of Othello: The Moor of Venice, The) (1952)
+         3360  5.000  Hoosiers (a.k.a. Best Shot) (1986)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 48766 (оценок в train_init: 7614):
+    ALS:
+       203882  4.811  Dead in the Water (2006)
+       225435  4.787  Wesley (2009)
+       275847  4.420  Beyond Words (2018)
+       275201  4.371  Gensan Punch (2021)
+       286911  4.331  Titler (2000)
+       216679  4.330  EvenHand (2002)
+       225425  4.308  Pilgrim's Progress - Journey To Heaven (2008)
+       194160  4.279  The Carrier (1988)
+       196787  4.252  The Law and the Fist (1964)
+       194278  4.206  How to Build a Time Machine (2016)
+    CF (item-based):
+          163  5.000  Desperado (1995)
+          907  5.000  Gay Divorcee, The (1934)
+          938  5.000  Gigi (1958)
+         1867  5.000  Tarzan and the Lost City (1998)
+         2137  5.000  Charlotte's Web (1973)
+         3154  5.000  Blood on the Sun (1945)
+         3374  5.000  Daughters of the Dust (1991)
+         3380  5.000  Railroaded! (1947)
+         3467  5.000  Hud (1963)
+         5834  5.000  Fingers (1978)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 207216 (оценок в train_init: 7315):
+    ALS:
+       194278  5.193  How to Build a Time Machine (2016)
+       286911  5.189  Titler (2000)
+       227066  5.096  Friendly Fire (2006)
+       231289  5.034  LIFE BEYOND: Chapter 2. The Museum of Alien Life (2020)
+       231287  5.034  LIFE BEYOND: Chapter 1. Alien life, deep time, and our place
+       219031  5.034  Pornography: A Secret History of Civilisation (1999)
+       204304  5.013  Leningrad: Kolshik (2017)
+       275201  4.956  Gensan Punch (2021)
+       196787  4.931  The Law and the Fist (1964)
+       203882  4.905  Dead in the Water (2006)
+    CF (item-based):
+        77947  5.000  Harishchandrachi Factory (2009)
+        83588  5.000  I Love You, I Love You (Je t'aime je t'aime) (1968)
+        95007  5.000  Entr'acte (1924)
+       106057  5.000  Wind with the Gone (El viento se llevó lo qué) (1998)
+       129048  5.000  Blue Rita (1977)
+       144376  5.000  11:00 AM (2013)
+       152621  5.000  Hokuspokus (1953)
+       179151  5.000  Band Drill (1894)
+       182135  5.000  Little Red Riding Hood (1922)
+       238052  5.000  A Glitch in the Matrix (2021)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 175998 (оценок в train_init: 7158):
+    ALS:
+       286911  5.004  Titler (2000)
+       227066  5.001  Friendly Fire (2006)
+       204304  4.960  Leningrad: Kolshik (2017)
+       194278  4.867  How to Build a Time Machine (2016)
+       231289  4.845  LIFE BEYOND: Chapter 2. The Museum of Alien Life (2020)
+       231287  4.845  LIFE BEYOND: Chapter 1. Alien life, deep time, and our place
+       219031  4.845  Pornography: A Secret History of Civilisation (1999)
+       221180  4.843  The Wobblies (1979)
+       193817  4.774  Kill Your Idols (2004)
+       196787  4.724  The Law and the Fist (1964)
+    CF (item-based):
+         1641  4.642  Full Monty, The (1997)
+         1997  4.500  Exorcist, The (1973)
+         4188  4.500  Hans Christian Andersen (1952)
+         4931  4.500  Don't Go in the House (1980)
+         5100  4.500  Man Who Loved Women, The (1983)
+         6029  4.500  Fun in Acapulco (1963)
+         6899  4.500  Alien from L.A. (1988)
+         8425  4.500  Meet the Applegates (1991)
+         8696  4.500  Breezy (1973)
+         8875  4.500  Come Back, Little Sheba (1952)
+    Пересечение топ-10: 0 из 10
+
+  Пользователь 76618 (оценок в train_init: 7107):
+    ALS:
+       135057  4.867  De Vliegende Hollander (1995)
+       204304  4.758  Leningrad: Kolshik (2017)
+       177903  4.747  Near Death (1989)
+       153184  4.727  Vergeef me
+       272201  4.673  Catherine Cohen: The Twist...? She's Gorgeous (2022)
+       181705  4.605  National Theatre Live: Hamlet (2015)
+       216615  4.572  Paper Dolls (2006)
+       241426  4.539  Fallen Angels (1985)
+       210739  4.523  The Taste of Violence (1961)
+       168478  4.515  Machines (2016)
+    CF (item-based):
+         3331  5.000  My Tutor (1983)
+       113374  5.000  Old Lady and the Pigeons, The (La vieille dame et les pigeon
+       179779  5.000  A Taxi Driver (2017)
+          900  5.000  American in Paris, An (1951)
+          907  5.000  Gay Divorcee, The (1934)
+          909  5.000  Apartment, The (1960)
+         1342  5.000  Candyman (1992)
+         1657  5.000  Wonderland (1997)
+         2065  5.000  Purple Rose of Cairo, The (1985)
+         2238  5.000  Seven Beauties (Pasqualino Settebellezze) (1976)
+    Пересечение топ-10: 0 из 10
+
+  Итого: среднее пересечение топ-10 списков ALS и CF — 0.0 из 10

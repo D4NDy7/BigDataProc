@@ -1,0 +1,325 @@
+HW4. Задание 1. Анализ датасета MovieLens
+Фамилия: Недорезов → вариант 35, вариант задания 1: 3 (жанры: Thriller, Sci-Fi, Adventure)
+=== Набор: small — фильмов 9 742  рейтингов 100 836 ===
+
+1) Жанры и количество фильмов:
+   Drama                  4 361
+   Comedy                 3 756
+   Thriller               1 894
+   Action                 1 828
+   Romance                1 596
+   Adventure              1 263
+   Crime                  1 199
+   Sci-Fi                   980
+   Horror                   978
+   Fantasy                  779
+   Children                 664
+   Animation                611
+   Mystery                  573
+   Documentary              440
+   War                      382
+   Musical                  334
+   Western                  167
+   IMAX                     158
+   Film-Noir                 87
+
+--- Жанр Thriller: фильмов 1 894 (с рейтингами 1 889) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Pulp Fiction (1994)                                            рейтингов      307  средний 4.197
+   Silence of the Lambs, The (1991)                               рейтингов      279  средний 4.161
+   Matrix, The (1999)                                             рейтингов      278  средний 4.192
+   Jurassic Park (1993)                                           рейтингов      238  средний 3.750
+   Fight Club (1999)                                              рейтингов      218  средний 4.273
+   Usual Suspects, The (1995)                                     рейтингов      204  средний 4.238
+   Seven (a.k.a. Se7en) (1995)                                    рейтингов      203  средний 3.975
+   Independence Day (a.k.a. ID4) (1996)                           рейтингов      202  средний 3.446
+   Fugitive, The (1993)                                           рейтингов      190  средний 3.992
+   Batman (1989)                                                  рейтингов      189  средний 3.429
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   30 Days of Night (2007)                                        рейтингов       11  средний 3.182
+   39 Steps, The (1935)                                           рейтингов       11  средний 4.045
+   Astronaut's Wife, The (1999)                                   рейтингов       11  средний 2.273
+   Badlands (1973)                                                рейтингов       11  средний 4.091
+   Body of Lies (2008)                                            рейтингов       11  средний 3.773
+   Candyman (1992)                                                рейтингов       11  средний 2.500
+   Children of the Corn (1984)                                    рейтингов       11  средний 2.455
+   Crash (1996)                                                   рейтингов       11  средний 3.091
+   Das Experiment (Experiment, The) (2001)                        рейтингов       11  средний 3.864
+   Descent, The (2005)                                            рейтингов       11  средний 3.545
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Fight Club (1999)                                              рейтингов      218  средний 4.273
+   Touch of Evil (1958)                                           рейтингов       17  средний 4.265
+   Rear Window (1954)                                             рейтингов       84  средний 4.262
+   Departed, The (2006)                                           рейтингов      107  средний 4.252
+   Manchurian Candidate, The (1962)                               рейтингов       30  средний 4.250
+   Notorious (1946)                                               рейтингов       20  средний 4.250
+   Outlaw Josey Wales, The (1976)                                 рейтингов       18  средний 4.250
+   Usual Suspects, The (1995)                                     рейтингов      204  средний 4.238
+   Third Man, The (1949)                                          рейтингов       24  средний 4.229
+   Miller's Crossing (1990)                                       рейтингов       20  средний 4.225
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   Speed 2: Cruise Control (1997)                                 рейтингов       19  средний 1.605
+   Rambo III (1988)                                               рейтингов       12  средний 1.917
+   Ultraviolet (2006)                                             рейтингов       13  средний 1.923
+   Anaconda (1997)                                                рейтингов       27  средний 1.926
+   Godzilla (1998)                                                рейтингов       33  средний 1.955
+   I Still Know What You Did Last Summer (1998)                   рейтингов       18  средний 2.056
+   Fast and the Furious: Tokyo Drift, The (Fast and the Furious 3 рейтингов       11  средний 2.091
+   Volcano (1997)                                                 рейтингов       15  средний 2.100
+   I Know What You Did Last Summer (1997)                         рейтингов       32  средний 2.109
+   Haunting, The (1999)                                           рейтингов       13  средний 2.115
+
+--- Жанр Sci-Fi: фильмов 980 (с рейтингами 980) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Matrix, The (1999)                                             рейтингов      278  средний 4.192
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов      251  средний 4.231
+   Jurassic Park (1993)                                           рейтингов      238  средний 3.750
+   Terminator 2: Judgment Day (1991)                              рейтингов      224  средний 3.971
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов      211  средний 4.216
+   Independence Day (a.k.a. ID4) (1996)                           рейтингов      202  средний 3.446
+   Star Wars: Episode VI - Return of the Jedi (1983)              рейтингов      196  средний 4.138
+   Twelve Monkeys (a.k.a. 12 Monkeys) (1995)                      рейтингов      177  средний 3.983
+   Back to the Future (1985)                                      рейтингов      171  средний 4.038
+   Men in Black (a.k.a. MIB) (1997)                               рейтингов      165  средний 3.488
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   Astronaut's Wife, The (1999)                                   рейтингов       11  средний 2.273
+   Black Panther (2017)                                           рейтингов       11  средний 3.727
+   Bulletproof Monk (2003)                                        рейтингов       11  средний 2.409
+   Frankenstein (1931)                                            рейтингов       11  средний 3.909
+   John Carter (2012)                                             рейтингов       11  средний 3.091
+   Meet the Robinsons (2007)                                      рейтингов       11  средний 3.545
+   Solaris (Solyaris) (1972)                                      рейтингов       11  средний 4.091
+   Stepford Wives, The (1975)                                     рейтингов       11  средний 3.182
+   The Amazing Spider-Man 2 (2014)                                рейтингов       11  средний 2.636
+   Transformers: Dark of the Moon (2011)                          рейтингов       11  средний 2.364
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Logan (2017)                                                   рейтингов       25  средний 4.280
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов      251  средний 4.231
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов      211  средний 4.216
+   Matrix, The (1999)                                             рейтингов      278  средний 4.192
+   Brazil (1985)                                                  рейтингов       59  средний 4.178
+   Eternal Sunshine of the Spotless Mind (2004)                   рейтингов      131  средний 4.160
+   Ghost in the Shell (Kôkaku kidôtai) (1995)                     рейтингов       27  средний 4.148
+   Star Wars: Episode VI - Return of the Jedi (1983)              рейтингов      196  средний 4.138
+   Blade Runner (1982)                                            рейтингов      124  средний 4.101
+   Solaris (Solyaris) (1972)                                      рейтингов       11  средний 4.091
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   Battlefield Earth (2000)                                       рейтингов       19  средний 1.658
+   Superman IV: The Quest for Peace (1987)                        рейтингов       16  средний 1.688
+   Ultraviolet (2006)                                             рейтингов       13  средний 1.923
+   Godzilla (1998)                                                рейтингов       33  средний 1.955
+   Super Mario Bros. (1993)                                       рейтингов       21  средний 2.000
+   Honey, I Blew Up the Kid (1992)                                рейтингов       20  средний 2.050
+   Howard the Duck (1986)                                         рейтингов       16  средний 2.156
+   Universal Soldier (1992)                                       рейтингов       17  средний 2.206
+   Wild Wild West (1999)                                          рейтингов       53  средний 2.208
+   Superman III (1983)                                            рейтингов       22  средний 2.250
+
+--- Жанр Adventure: фильмов 1 263 (с рейтингами 1 262) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов      251  средний 4.231
+   Jurassic Park (1993)                                           рейтингов      238  средний 3.750
+   Toy Story (1995)                                               рейтингов      215  средний 3.921
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов      211  средний 4.216
+   Independence Day (a.k.a. ID4) (1996)                           рейтингов      202  средний 3.446
+   Apollo 13 (1995)                                               рейтингов      201  средний 3.846
+   Raiders of the Lost Ark (Indiana Jones and the Raiders of the  рейтингов      200  средний 4.207
+   Lord of the Rings: The Fellowship of the Ring, The (2001)      рейтингов      198  средний 4.106
+   Star Wars: Episode VI - Return of the Jedi (1983)              рейтингов      196  средний 4.138
+   Lord of the Rings: The Two Towers, The (2002)                  рейтингов      188  средний 4.021
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   All Dogs Go to Heaven 2 (1996)                                 рейтингов       11  средний 3.182
+   Avengers, The (1998)                                           рейтингов       11  средний 2.318
+   Bedtime Stories (2008)                                         рейтингов       11  средний 3.364
+   Big Blue, The (Grand bleu, Le) (1988)                          рейтингов       11  средний 3.455
+   Black Panther (2017)                                           рейтингов       11  средний 3.727
+   Bulletproof Monk (2003)                                        рейтингов       11  средний 2.409
+   Chitty Chitty Bang Bang (1968)                                 рейтингов       11  средний 3.455
+   Descent, The (2005)                                            рейтингов       11  средний 3.545
+   Doctor Dolittle (1967)                                         рейтингов       11  средний 3.773
+   Edge, The (1997)                                               рейтингов       11  средний 3.000
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Lawrence of Arabia (1962)                                      рейтингов       45  средний 4.300
+   Outlaw Josey Wales, The (1976)                                 рейтингов       18  средний 4.250
+   Princess Bride, The (1987)                                     рейтингов      142  средний 4.232
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов      251  средний 4.231
+   Yojimbo (1961)                                                 рейтингов       13  средний 4.231
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов      211  средний 4.216
+   Raiders of the Lost Ark (Indiana Jones and the Raiders of the  рейтингов      200  средний 4.207
+   Seven Samurai (Shichinin no samurai) (1954)                    рейтингов       48  средний 4.188
+   North by Northwest (1959)                                      рейтингов       57  средний 4.184
+   Monty Python and the Holy Grail (1975)                         рейтингов      136  средний 4.162
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   Superman IV: The Quest for Peace (1987)                        рейтингов       16  средний 1.688
+   Karate Kid, Part III, The (1989)                               рейтингов       14  средний 1.750
+   Dungeons & Dragons (2000)                                      рейтингов       12  средний 1.833
+   Rambo III (1988)                                               рейтингов       12  средний 1.917
+   Anaconda (1997)                                                рейтингов       27  средний 1.926
+   Super Mario Bros. (1993)                                       рейтингов       21  средний 2.000
+   Teenage Mutant Ninja Turtles III (1993)                        рейтингов       14  средний 2.071
+   Dukes of Hazzard, The (2005)                                   рейтингов       12  средний 2.083
+   Inspector Gadget (1999)                                        рейтингов       21  средний 2.095
+   Howard the Duck (1986)                                         рейтингов       16  средний 2.156
+
+=== Набор: full — фильмов 86 537  рейтингов 33 832 162 ===
+
+1) Жанры и количество фильмов:
+   Drama                 33 681
+   Comedy                22 829
+   Thriller              11 675
+   Romance               10 172
+   Action                 9 563
+   Documentary            9 283
+   Horror                 8 570
+   Crime                  6 917
+   Adventure              5 349
+   Sci-Fi                 4 850
+   Animation              4 579
+   Children               4 367
+   Mystery                3 972
+   Fantasy                3 821
+   War                    2 301
+   Western                1 690
+   Musical                1 059
+   Film-Noir                354
+   IMAX                     195
+    We're Comin' To Get Ya!"" (2014)"       1
+
+--- Жанр Thriller: фильмов 11 675 (с рейтингами 11 413) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Pulp Fiction (1994)                                            рейтингов   108756  средний 4.192
+   Matrix, The (1999)                                             рейтингов   107056  средний 4.161
+   Silence of the Lambs, The (1991)                               рейтингов   101802  средний 4.150
+   Fight Club (1999)                                              рейтингов    86207  средний 4.236
+   Jurassic Park (1993)                                           рейтингов    83026  средний 3.689
+   Usual Suspects, The (1995)                                     рейтингов    72893  средний 4.268
+   Seven (a.k.a. Se7en) (1995)                                    рейтингов    65666  средний 4.088
+   Inception (2010)                                               рейтингов    65056  средний 4.176
+   Independence Day (a.k.a. ID4) (1996)                           рейтингов    63687  средний 3.402
+   Fargo (1996)                                                   рейтингов    61977  средний 4.115
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   'Gator Bait (1974)                                             рейтингов       11  средний 2.955
+   13 Minutes (2021)                                              рейтингов       11  средний 2.682
+   26 Years (2012)                                                рейтингов       11  средний 3.182
+   A Bluebird in My Heart (2018)                                  рейтингов       11  средний 3.000
+   A Cry in the Wild (1990)                                       рейтингов       11  средний 3.091
+   A Grain of Truth (2015)                                        рейтингов       11  средний 2.773
+   Abandoned (2015)                                               рейтингов       11  средний 3.182
+   Acolytes (2008)                                                рейтингов       11  средний 2.727
+   American Perfekt (1997)                                        рейтингов       11  средний 2.955
+   American Siege (2022)                                          рейтингов       11  средний 1.864
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Kantara (2022)                                                 рейтингов       13  средний 4.423
+   Usual Suspects, The (1995)                                     рейтингов    72893  средний 4.268
+   Fight Club (1999)                                              рейтингов    86207  средний 4.236
+   Rear Window (1954)                                             рейтингов    26064  средний 4.223
+   Lives of Others, The (Das leben der Anderen) (2006)            рейтингов    12626  средний 4.201
+   Pulp Fiction (1994)                                            рейтингов   108756  средний 4.192
+   North by Northwest (1959)                                      рейтингов    21883  средний 4.187
+   City of God (Cidade de Deus) (2002)                            рейтингов    27209  средний 4.184
+   Third Man, The (1949)                                          рейтингов     9277  средний 4.182
+   Inception (2010)                                               рейтингов    65056  средний 4.176
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   Hip Hop Witch, Da (2000)                                       рейтингов       31  средний 0.855
+   Titanic 2 (2010)                                               рейтингов       22  средний 1.045
+   Mrs. Serial Killer (2020)                                      рейтингов       12  средний 1.333
+   Discarnate (2019)                                              рейтингов       12  средний 1.375
+   The Legend of La Llorona (2020)                                рейтингов       16  средний 1.438
+   The Attic (2008)                                               рейтингов       12  средний 1.458
+   Alone in the Dark (2005)                                       рейтингов      624  средний 1.498
+   Anaconda: The Offspring (2008)                                 рейтингов       55  средний 1.500
+   Forever (2015)                                                 рейтингов       14  средний 1.500
+   River Runs Red (2018)                                          рейтингов       12  средний 1.500
+
+--- Жанр Sci-Fi: фильмов 4 850 (с рейтингами 4 737) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Matrix, The (1999)                                             рейтингов   107056  средний 4.161
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов    97202  средний 4.092
+   Jurassic Park (1993)                                           рейтингов    83026  средний 3.689
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов    80200  средний 4.118
+   Star Wars: Episode VI - Return of the Jedi (1983)              рейтингов    76773  средний 3.981
+   Terminator 2: Judgment Day (1991)                              рейтингов    71820  средний 3.962
+   Back to the Future (1985)                                      рейтингов    67777  средний 3.958
+   Inception (2010)                                               рейтингов    65056  средний 4.176
+   Independence Day (a.k.a. ID4) (1996)                           рейтингов    63687  средний 3.402
+   Twelve Monkeys (a.k.a. 12 Monkeys) (1995)                      рейтингов    59730  средний 3.897
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   5th Passenger (2018)                                           рейтингов       11  средний 2.409
+   AE Apocalypse Earth (2013)                                     рейтингов       11  средний 1.818
+   Abiogenesis (2011)                                             рейтингов       11  средний 3.182
+   Android Cop (2014)                                             рейтингов       11  средний 2.727
+   Aqua Teen Forever: Plantasm (2022)                             рейтингов       11  средний 2.682
+   Astro (2018)                                                   рейтингов       11  средний 2.545
+   Battle in Outer Space (1959)                                   рейтингов       11  средний 2.773
+   Battletruck (1982)                                             рейтингов       11  средний 2.273
+   Black Hollow Cage (2017)                                       рейтингов       11  средний 2.864
+   City in the Sea (1965)                                         рейтингов       11  средний 2.091
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Spider-Man: Across the Spider-Verse (2023)                     рейтингов      528  средний 4.253
+   Spider-Man: Into the Spider-Verse (2018)                       рейтингов    10885  средний 4.192
+   Inception (2010)                                               рейтингов    65056  средний 4.176
+   Firefly (2002)                                                 рейтингов      895  средний 4.174
+   Matrix, The (1999)                                             рейтингов   107056  средний 4.161
+   Ghost in the Shell: Stand Alone Complex - Individual Eleven (2 рейтингов       50  средний 4.160
+   I Am So Proud of You (2008)                                    рейтингов       99  средний 4.152
+   Interstellar (2014)                                            рейтингов    40603  средний 4.147
+   Prestige, The (2006)                                           рейтингов    34046  средний 4.123
+   Attack On Titan (2013)                                         рейтингов      263  средний 4.122
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   6-Headed Shark Attack (2018)                                   рейтингов       27  средний 0.907
+   A Nymphoid Barbarian in Dinosaur Hell (1990)                   рейтингов       15  средний 0.933
+   Bigfoot (2012)                                                 рейтингов       17  средний 1.059
+   AVH: Alien vs. Hunter (2007)                                   рейтингов       14  средний 1.214
+   Transmorphers (2007)                                           рейтингов       22  средний 1.250
+   51 (2011)                                                      рейтингов       14  средний 1.321
+   Future War (1997)                                              рейтингов       11  средний 1.364
+   Atlantic Rim (2013)                                            рейтингов       26  средний 1.365
+   Carnosaur 3: Primal Species (1996)                             рейтингов      155  средний 1.368
+   Mega Piranha (2010)                                            рейтингов       28  средний 1.393
+
+--- Жанр Adventure: фильмов 5 349 (с рейтингами 5 100) ---
+2) Топ-10 фильмов с наибольшим количеством рейтингов:
+   Star Wars: Episode IV - A New Hope (1977)                      рейтингов    97202  средний 4.092
+   Jurassic Park (1993)                                           рейтингов    83026  средний 3.689
+   Star Wars: Episode V - The Empire Strikes Back (1980)          рейтингов    80200  средний 4.118
+   Lord of the Rings: The Fellowship of the Ring, The (2001)      рейтингов    79940  средний 4.099
+   Toy Story (1995)                                               рейтингов    76813  средний 3.894
+   Star Wars: Episode VI - Return of the Jedi (1983)              рейтингов    76773  средний 3.981
+   Lord of the Rings: The Return of the King, The (2003)          рейтингов    75512  средний 4.110
+   Raiders of the Lost Ark (Indiana Jones and the Raiders of the  рейтингов    75248  средний 4.101
+   Lord of the Rings: The Two Towers, The (2002)                  рейтингов    73687  средний 4.081
+   Back to the Future (1985)                                      рейтингов    67777  средний 3.958
+3) Топ-10 фильмов с наименьшим количеством рейтингов (> 10):
+   A Cry in the Wild (1990)                                       рейтингов       11  средний 3.091
+   A Tourist's Guide to Love (2023)                               рейтингов       11  средний 3.409
+   Adventures of Mowgli: The Fight (1970)                         рейтингов       11  средний 3.727
+   Away (2019)                                                    рейтингов       11  средний 3.000
+   Battle in Outer Space (1959)                                   рейтингов       11  средний 2.773
+   Battletruck (1982)                                             рейтингов       11  средний 2.273
+   Bear Island (1979)                                             рейтингов       11  средний 3.091
+   Blackie the Pirate (1971)                                      рейтингов       11  средний 3.000
+   Businessmen (1962)                                             рейтингов       11  средний 3.727
+   City in the Sea (1965)                                         рейтингов       11  средний 2.091
+4) Топ-10 фильмов с наибольшим средним рейтингом (рейтингов > 10):
+   Over the Garden Wall (2013)                                    рейтингов     1430  средний 4.257
+   Spider-Man: Across the Spider-Verse (2023)                     рейтингов      528  средний 4.253
+   Seven Samurai (Shichinin no samurai) (1954)                    рейтингов    17120  средний 4.251
+   Adventure Time: Elements (2017)                                рейтингов       12  средний 4.250
+   Spirited Away (Sen to Chihiro no kamikakushi) (2001)           рейтингов    35375  средний 4.226
+   Spider-Man: Into the Spider-Verse (2018)                       рейтингов    10885  средний 4.192
+   North by Northwest (1959)                                      рейтингов    21883  средний 4.187
+   City of God (Cidade de Deus) (2002)                            рейтингов    27209  средний 4.184
+   Firefly (2002)                                                 рейтингов      895  средний 4.174
+   Yojimbo (1961)                                                 рейтингов     5208  средний 4.167
+5) Топ-10 фильмов с наименьшим средним рейтингом (рейтингов > 10):
+   Kidnapping, Caucasian Style (2014)                             рейтингов       17  средний 0.912
+   Titanic 2 (2010)                                               рейтингов       22  средний 1.045
+   Bigfoot (2012)                                                 рейтингов       17  средний 1.059
+   Beethoven's Treasure Tail (2014)                               рейтингов       15  средний 1.167
+   Barney's Great Adventure (1998)                                рейтингов      463  средний 1.234
+   Son of the Mask (2005)                                         рейтингов      847  средний 1.241
+   Transmorphers (2007)                                           рейтингов       22  средний 1.250
+   Cool Cat Saves the Kids (2015)                                 рейтингов       31  средний 1.290
+   Mega Piranha (2010)                                            рейтингов       28  средний 1.393
+   The Star Wars Holiday Special (1978)                           рейтингов      248  средний 1.399
+
